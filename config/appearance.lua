@@ -1,7 +1,7 @@
 return function(wezterm, config)
   -- 默认的长宽
-  config.initial_cols = 120
-  config.initial_rows = 28
+  config.initial_cols = 80
+  config.initial_rows = 20
 
   config.window_decorations = "RESIZE"
   -- 关掉才可以有顶部栏的样式调整
